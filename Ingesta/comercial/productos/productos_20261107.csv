@@ -1,0 +1,11 @@
+producto_id,nombre,categoria,precio,fecha_actualizacion,marca
+P007,Queso campesino,Lácteos,14900,2026-11-07 05:00:00,Cordillera
+P016,Pasta 500 g,Despensa,4900,2026-11-07 05:00:00,Andina
+P010,Galletas surtidas,Snacks,12000,2026-11-07 05:00:00,Del Valle
+P008,Gaseosa 1.5 L,Bebidas,7600,2026-11-07 05:00:00,Andina
+P004,Detergente 3 kg,Aseo,0,2026-11-07 05:00:00,Andina
+P015,JUGO DE NARANJA 1 L, Bebidas,9600,2026-11-07 05:00:00,Cordillera
+P006, Leche entera 6 u,LÁCTEOS,23400,2026-11-07 05:00:00,Del Valle
+P009,Agua 600 ml x12,Bebidas,17400,2026-11-07 05:00:00,La Sabana
+P010,Galletas surtidas,Snacks,12000,2026-11-07 05:00:00,Del Valle
+P003,Aceite de oliva 1 L,Despensa,51900,2026-11-07 05:00:00,Cordillera

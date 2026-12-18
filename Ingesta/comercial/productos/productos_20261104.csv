@@ -1,0 +1,11 @@
+producto_id,nombre,categoria,precio,fecha_actualizacion
+P009,Agua 600 ml x12,Bebidas,0,2026-11-04 05:00:00
+P004,Detergente 3 kg,Aseo,31900,2026-11-04 05:00:00
+P007,Queso campesino,Lácteos,14200,2026-11-04 05:00:00
+P011,Papas fritas 150 g,Snacks,6200,2026-11-04 05:00:00
+P002,Arroz 5 kg,Despensa,23700,2026-11-03 05:00:00
+P008,  Gaseosa 1.5 L  ,bebidas,6900,2026-11-04 05:00:00
+P005, Jabón de manos,ASEO,9300,2026-11-04 05:00:00
+P010,GALLETAS SURTIDAS, Snacks,10900,2026-11-04 05:00:00
+P012,Chocolate en barra,Snacks,7400,2026-11-04 05:00:00
+P013,Yogur griego,Lácteos,11800,2026-11-04 05:00:00

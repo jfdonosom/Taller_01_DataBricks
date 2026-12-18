@@ -1,0 +1,11 @@
+producto_id,nombre,categoria,precio,fecha_actualizacion
+P007,Queso campesino,Lácteos,14200,2026-11-05 05:00:00
+P005,Jabón de manos,Aseo,9300,2026-11-05 05:00:00
+P013,Yogur griego,Lácteos,13600,2026-11-05 05:00:00
+P010,Galletas surtidas,Snacks,10900,2026-11-05 05:00:00
+P009,AGUA 600 ML X12,BEBIDAS,15800,2026-11-05 05:00:00
+P001,Café molido 500 g,Despensa,18900,2026-11-03 05:00:00
+P014,Suavizante 2 L,Aseo,19900,2026-11-05 05:00:00
+P011,Papas fritas 150 g,Snacks,6200,2026-11-05 05:00:00
+P008,Gaseosa 1.5 L,Bebidas,7600,2026-11-05 05:00:00
+P003,Aceite de oliva 1 L,Despensa,-1500,2026-11-05 05:00:00

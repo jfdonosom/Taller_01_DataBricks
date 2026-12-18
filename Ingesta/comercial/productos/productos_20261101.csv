@@ -1,0 +1,11 @@
+producto_id,nombre,categoria,precio,fecha_actualizacion
+P010,Galletas surtidas,Snacks,9900,2026-11-01 05:00:00
+P008,Gaseosa 1.5 L,Bebidas,6900,2026-11-01 05:00:00
+P009,Agua 600 ml x12,Bebidas,15800,2026-11-01 05:00:00
+P005, Jabón de manos,  Aseo  ,8900,2026-11-01 05:00:00
+P003,Aceite de oliva 1 L,Despensa,42900,2026-11-01 05:00:00
+P004,Detergente 3 kg,Aseo,31900,2026-11-01 05:00:00
+P006,Leche entera 6 u,Lácteos,23400,2026-11-01 05:00:00
+P007,Queso campesino,Lácteos,14200,2026-11-01 05:00:00
+P002,Arroz 5 kg,Despensa,21500,2026-11-01 05:00:00
+P001,Café molido 500 g,Despensa,18900,2026-11-01 05:00:00

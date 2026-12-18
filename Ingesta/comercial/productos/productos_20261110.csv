@@ -1,0 +1,11 @@
+producto_id,nombre,categoria,precio,fecha_actualizacion,marca
+P011,Papas fritas 150 g,Snacks,6200,2026-11-10 05:00:00,Cordillera
+P013,Yogur griego,Lácteos,15600,2026-11-10 05:00:00,La Sabana
+P018,Cereal 400 g,Despensa,16400,2026-11-10 05:00:00,Del Valle
+P016,Pasta 500 g,Despensa,4400,2026-11-10 05:00:00,Andina
+P010,Galletas surtidas,Snacks,0,2026-11-10 05:00:00,Del Valle
+P018,Cereal 400 g,Despensa,16400,2026-11-10 05:00:00,Del Valle
+P003,  Aceite de oliva 1 L  ,  Despensa  ,51900,2026-11-10 05:00:00,Cordillera
+P019,Mantequilla 250 g,Lácteos,9600,2026-11-10 05:00:00,Cordillera
+P004, Detergente 3 kg, Aseo,35100,2026-11-10 05:00:00,Andina
+P006,Leche entera 6 u,Lácteos,23400,2026-11-10 05:00:00,Del Valle

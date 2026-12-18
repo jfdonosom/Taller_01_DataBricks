@@ -1,0 +1,11 @@
+cliente_id,nombre,email,ciudad,segmento,fecha_actualizacion
+,Registro Sin Id,sin.id@correo.com,Cali,Retail,2026-11-04 06:00:00
+C010,Santiago García,santiago.garcia10@correo.com,Cartagena,Corporativo,2026-11-04 06:00:00
+C018,Carlos Rodríguez,carlos.rodriguez18@correo.com,Barranquilla,Corporativo,2026-11-04 06:00:00
+C016,Santiago Gómez,santiago.gomez16@correo.com,Pereira,Retail,2026-11-04 07:00:00
+C018,Carlos Rodríguez,carlos.rodriguez18@correo.com,Barranquilla,Corporativo,2026-11-04 06:00:00
+C019,Paula Pérez,paula.perez19@correo.com,Barranquilla,Corporativo,2026-11-04 06:00:00
+C001,luis lópez,LUIS.LOPEZ01@CORREO.COM,CARTAGENA,Retail,2026-11-04 06:00:00
+C016,Santiago Gómez,santiago.gomez16@correo.com,Barranquilla,Retail,2026-11-04 06:00:00
+C017,Sofía López,sofia.lopez17@correo.com,Medellín,Corporativo,2026-11-04 06:00:00
+C011,Carlos López,carlos.lopez11@correo.com,Cartagena,Corporativo,2026-11-04 06:00:00

@@ -1,0 +1,11 @@
+producto_id,nombre,categoria,precio,fecha_actualizacion,marca
+P016,Pasta 500 g,Despensa,4900,2026-11-07 05:00:00,Andina
+P005,Jabón de manos,Aseo,9300,2026-11-08 05:00:00,La Sabana
+P014,Suavizante 2 L,Aseo,19900,2026-11-08 05:00:00,Del Valle
+P008,Gaseosa 1.5 L,Bebidas,8000,2026-11-08 05:00:00,Andina
+P004,Detergente 3 kg,Aseo,35100,2026-11-08 05:00:00,Andina
+P012,Chocolate en barra,Snacks,-1500,2026-11-08 05:00:00,Andina
+P017,Atún en lata,Despensa,7900,2026-11-08 05:00:00,La Sabana
+P006, Leche entera 6 u,lácteos,23400,2026-11-08 05:00:00,Del Valle
+P001,Café molido 500 g,Despensa,18900,2026-11-08 05:00:00,La Sabana
+P010,Galletas surtidas,Snacks,12000,2026-11-08 05:00:00,Del Valle

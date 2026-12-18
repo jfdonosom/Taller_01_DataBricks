@@ -1,0 +1,11 @@
+producto_id,nombre,categoria,precio,fecha_actualizacion
+P006,LECHE ENTERA 6 U,LÁCTEOS,23400,2026-11-03 05:00:00
+P007,Queso campesino,Lácteos,14200,2026-11-02 05:00:00
+P012,Chocolate en barra,Snacks,7400,2026-11-03 05:00:00
+P003, Aceite de oliva 1 L, Despensa,51900,2026-11-03 05:00:00
+P010,Galletas surtidas,Snacks,9900,2026-11-03 05:00:00
+P001,Café molido 500 g,Despensa,18900,2026-11-03 05:00:00
+P005,Jabón de manos,Aseo,8900,2026-11-03 05:00:00
+P011,Papas fritas 150 g,Snacks,6200,2026-11-03 05:00:00
+P007,Queso campesino,Lácteos,-1500,2026-11-03 05:00:00
+P002,arroz 5 kg,despensa,23700,2026-11-03 05:00:00

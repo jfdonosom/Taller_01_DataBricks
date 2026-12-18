@@ -1,0 +1,11 @@
+cliente_id,nombre,email,ciudad,segmento,fecha_actualizacion
+C025,Natalia Silva,natalia.silva25@correo.com,Barranquilla,Corporativo,2026-11-06 06:00:00
+C012,Sofía Pérez,sofia.perez12@correo.com,Barranquilla,Corporativo,2026-11-06 06:00:00
+C011,Carlos López,carlos.lopez11@correo.com,Bogotá,Corporativo,2026-11-06 06:00:00
+C003, Isabella Martínez,ISABELLA.MARTINEZ03@CORREO.COM,cartagena,Pyme,2026-11-06 06:00:00
+C023,Valentina Vargas,valentina.vargas23@correo.com,Medellín,Pyme,2026-11-06 06:00:00
+C024,Valentina López,valentina.lopez24@correo.com,Bucaramanga,Corporativo,2026-11-06 06:00:00
+C011,Carlos López,carlos.lopez11@correo.com,Barranquilla,Corporativo,2026-11-06 07:00:00
+C024,Valentina López,valentina.lopez24@correo.com,Bucaramanga,Corporativo,2026-11-06 06:00:00
+,Registro Sin Id,sin.id@correo.com,Cali,Retail,2026-11-06 06:00:00
+C002,Daniela Vargas,daniela.vargas02@correo.com,Cartagena,Pyme,2026-11-06 06:00:00

@@ -1,0 +1,11 @@
+producto_id,nombre,categoria,precio,fecha_actualizacion,marca
+P013,Yogur griego,Lácteos,13600,2026-11-09 05:00:00,La Sabana
+P012,Chocolate en barra,Snacks,7800,2026-11-09 05:00:00,Andina
+P004,Detergente 3 kg,Aseo,35100,2026-11-09 05:00:00,Andina
+P018,Cereal 400 g,Despensa,16400,2026-11-09 05:00:00,Del Valle
+P011,Papas fritas 150 g,Snacks,6200,2026-11-09 05:00:00,Cordillera
+P014,Suavizante 2 L,Aseo,-1500,2026-11-09 05:00:00,Del Valle
+P008,Gaseosa 1.5 L,Bebidas,8000,2026-11-09 05:00:00,Andina
+P002,Arroz 5 kg,Despensa,23700,2026-11-09 05:00:00,Del Valle
+P015,Jugo de naranja 1 L,Bebidas,10600,2026-11-09 05:00:00,Cordillera
+P004,Detergente 3 kg,Aseo,35100,2026-11-09 05:00:00,Andina
